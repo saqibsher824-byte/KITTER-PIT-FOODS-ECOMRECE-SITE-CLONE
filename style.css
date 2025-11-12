@@ -1,0 +1,136 @@
+@import url('https://fonts.googleapis.com/css2?family=Carter+One&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    padding: 0;margin: 0;
+    font-family: "Poppins", sans-serif;
+}
+:root{
+    --f1--:"Carter One",
+        system-ui;
+}
+/* repitition */
+.hoverc:hover{
+transform: scale(1.1);
+transition: all .3s ease-in;
+}
+.hoverc{
+transition: all .5s ease-in;
+}
+.hover:hover{
+    background-color: rgb(237, 98, 52)!important;
+    transition: .3s ease;
+    color: white;
+}
+.hoveran:hover{
+    background-color: rgb(0, 0, 0)!important;
+    transition: .5s ease;
+    color: white;
+}
+
+.hovert:hover{
+ color: rgb(237, 98, 52)!important;
+    transition: .3s ease;
+}
+.hide {
+    display: none;
+
+}
+ul li{
+    list-style: none;
+}
+.img{
+    background-image: url(images/service-image.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 133px;
+    height: 149px;
+}
+.it{
+    flex-basis: 33%;
+}
+.it:hover .a1{
+    transition: all .5s ease;
+    content: url(images/product-1_0.jpg);
+}
+.it:hover .a2{
+    transition: all .5s ease;
+    content: url(images/product-2_0.jpg);
+}
+.it:hover .a3{
+    transition: all .5s ease;
+    content: url(images/product-3_0.jpg);
+}
+.it:hover .a4{
+    transition: all .5s ease;
+    content: url(images/product-4_0.jpg);
+}
+.it:hover .a5{
+    transition: all .5s ease;
+    content: url(images/product-5_0.jpg);
+}
+.it:hover .a6{
+    transition: all .5s ease;
+    content: url(images/product-6_0.jpg);
+}
+.it:hover .a7{
+    transition: all .5s ease;
+    content: url(images/product-7_0.jpg);
+}
+.it:hover .a8{
+    transition: all .5s ease;
+    content: url(images/product-8_0.jpg);
+}
+.icons{
+
+    opacity: 0;
+    transition: all .5s ease;
+}
+.it:hover .icons{
+    opacity: 1;
+}
+.icons:hover{
+background-color: rgb(247, 175, 82)!important;
+}
+.left{
+    flex-grow: 2;
+}
+.vaw{
+    background-image: url(images/cta-bg.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 450px;
+    width: 100%;
+ 
+}
+
+
+.bg{
+    background-image: url(images/hero-banner.jpg);
+    width: 100%;
+    height: 80vh;
+    background-position: center center;
+    background-size: cover;
+}
+footer{
+    background-image:url(images/footer-bg.jpg);
+    background-repeat: no-repeat;
+    background-position: center left;
+    background-size: cover;
+    width: 100%;
+    height: 370px;
+    
+}
+
+    /* meadia */
+@media (max-width: 992px) {
+.hide{
+    display: flex;
+}
+.d{
+    display: none;
+}
+}
+
+    /* meadia */
